@@ -16,7 +16,11 @@ const audioPlay = new Audio('/sons/play.wav');
 const audioPausa = new Audio('/sons/pause.mp3');
 const audioTempoFinalizado = new Audio('./sons/beep.mp3')
 
+<<<<<<< HEAD
 let tempoDecorridoEmSegundos = 30
+=======
+let tempoDecorridoEmSegundos = 1500
+>>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
 let intervaloId = null
 
 musica.loop = true
@@ -30,19 +34,31 @@ musicaFocoInput.addEventListener('change', () => {
 })
 
 focoBt.addEventListener('click', () => {
+<<<<<<< HEAD
     tempoDecorridoEmSegundos = 30
+=======
+    tempoDecorridoEmSegundos = 1500
+>>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
     alterarContexto('foco')
     focoBt.classList.add('active')
 })
 
 curtoBt.addEventListener('click', () => {
+<<<<<<< HEAD
     tempoDecorridoEmSegundos = 5
+=======
+    tempoDecorridoEmSegundos = 300
+>>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
     alterarContexto('descanso-curto')
     curtoBt.classList.add('active')
 })
 
 longoBt.addEventListener('click', () => {
+<<<<<<< HEAD
     tempoDecorridoEmSegundos = 15
+=======
+    tempoDecorridoEmSegundos = 900
+>>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
     alterarContexto('descanso-longo')
     longoBt.classList.add('active')
 })
@@ -79,11 +95,14 @@ const contagemRegressiva = () => {
     if(tempoDecorridoEmSegundos <= 0){
         audioTempoFinalizado.play()
         alert('Tempo finalizado!')
+<<<<<<< HEAD
         const focoAtivo = html.getAttribute('data-contexto') == 'foco'
         if (focoAtivo) {
             const evento = new CustomEvent('FocoFinalizado')
             document.dispatchEvent(evento)
         }
+=======
+>>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
         zerar()
         return
     }
