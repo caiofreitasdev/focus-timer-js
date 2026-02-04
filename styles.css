@@ -5,13 +5,17 @@
     --fundo-card-timer: rgba(20, 68, 128, 0.30);
     --lils: #B872FF;
     --linear-botes: linear-gradient(180deg, #B872FF 0%, #144480 100%);
-<<<<<<< HEAD
     --azul-profundo: #01080E;
     --fundo-card: rgba(255, 255, 255, 0.50);
     --fundo-card-concludo: rgba(0, 244, 191, 0.40);
-=======
->>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
 }
+
+/* Dark mode */
+html.dark {
+    background: var(--azul-profundo);
+    color: var(--color-secondary);
+}
+
 
 [data-contexto="foco"] {
     --main-bg-color: linear-gradient(180deg, #8B1FF8 0%, #041832 48.44%, #01080E 100%);
@@ -43,7 +47,12 @@ body {
     background-repeat: no-repeat;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: 'Unbounded', cursive;
 }
 
@@ -200,7 +209,8 @@ h1, h2, h3, h4, h5, h6 {
     transition: background 0.25s;
 }
 
-.toggle-switch:before, .toggle-switch:after {
+.toggle-switch:before,
+.toggle-switch:after {
     content: "";
 }
 
@@ -220,11 +230,11 @@ h1, h2, h3, h4, h5, h6 {
     background: linear-gradient(to bottom, #fff 0%, #fff 100%);
 }
 
-.toggle-checkbox:checked + .toggle-switch {
+.toggle-checkbox:checked+.toggle-switch {
     background: var(--lils);
 }
 
-.toggle-checkbox:checked + .toggle-switch:before {
+.toggle-checkbox:checked+.toggle-switch:before {
     left: 3rem;
 }
 
@@ -236,6 +246,7 @@ h1, h2, h3, h4, h5, h6 {
 /* fim - toggle */
 
 <<<<<<< HEAD
+
 /* dropdown */
 .dropdown-container {
     position: relative;
@@ -252,7 +263,7 @@ h1, h2, h3, h4, h5, h6 {
 }
 
 .app__section-task-header__ul:hover,
-.app_button-more:hover ~ .app__section-task-header__ul {
+.app_button-more:hover~.app__section-task-header__ul {
     display: block;
     text-align: right;
     border-radius: 0.8rem;
@@ -279,9 +290,67 @@ h1, h2, h3, h4, h5, h6 {
 
 /* fim - dropdown */
 
+/* Settings panel */
+.app__settings {
+    background: var(--fundo-card);
+    padding: 1.6rem;
+    border-radius: 0.8rem;
+    margin-top: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
 
-=======
->>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
+.app__settings.hidden {
+    display: none;
+}
+
+.app__settings-group {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+}
+
+.app__settings-group label {
+    font-family: Montserrat;
+    color: var(--color-secondary);
+    font-size: 1.4rem;
+}
+
+.app__settings-group input,
+.app__settings-group select {
+    padding: 0.4rem;
+    border: 0.1rem solid var(--azul-royal);
+    border-radius: 0.4rem;
+    background: #fff;
+}
+
+.app__settings-close {
+    align-self: flex-end;
+    background: var(--azul-royal);
+    color: var(--color-secondary);
+    border: none;
+    padding: 0.4rem 0.8rem;
+    border-radius: 0.4rem;
+    cursor: pointer;
+}
+
+/* Stats section */
+.app__stats {
+    background: var(--fundo-card);
+    padding: 1rem;
+    border-radius: 0.8rem;
+    margin-top: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    color: var(--color-secondary);
+    font-family: Montserrat;
+    font-size: 1.4rem;
+}
+
+/* End of custom additions */
+
 /* Para Tablets */
 @media (max-width: 1024px) and (min-width: 768px) {
     .app__section-banner-container {
@@ -302,9 +371,8 @@ h1, h2, h3, h4, h5, h6 {
     .app__card-timer {
         font-size: 6rem;
     }
-<<<<<<< HEAD
 
-    .app__section-active-task {
+    <<<<<<< HEAD .app__section-active-task {
         gap: 2rem;
     }
 }
@@ -434,7 +502,7 @@ h1, h2, h3, h4, h5, h6 {
     font-size: 1.8rem;
     font-style: normal;
     font-weight: 600;
-    line-height: 150%; 
+    line-height: 150%;
     font-family: Montserrat;
 }
 
@@ -517,6 +585,8 @@ h1, h2, h3, h4, h5, h6 {
     opacity: 0.8;
     cursor: not-allowed;
 }
+
 =======
 }
->>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
+
+>>>>>>>bb438754c0d88e09d360c257b28310264d1c9094

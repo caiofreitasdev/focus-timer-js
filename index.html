@@ -16,15 +16,48 @@
         rel="stylesheet">
     <link rel="stylesheet" href="./styles.css">
     <script src="./script.js" defer></script>
-<<<<<<< HEAD
-    <script src="./script-crud.js" defer></script>
-=======
->>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
+    <<<<<<< HEAD <script src="./script-crud.js" defer>
+        </script>
+        =======
+        >>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
 </head>
 
 <body>
     <main class="app">
         <header class="app__header">
+            <!-- Settings button -->
+            <button id="settings-toggle" class="app__header-settings" aria-label="Configurações">
+                <img src="/imagens/settings.svg" alt="Configurações" class="app__header-settings-icon" />
+            </button>
+            <!-- Settings panel (initially hidden) -->
+            <div id="settings-panel" class="app__settings hidden" aria-hidden="true">
+                <h2 class="app__settings-title">Configurações</h2>
+                <div class="app__settings-group">
+                    <label for="focus-duration">Duração do foco (min):</label>
+                    <input type="number" id="focus-duration" min="1" max="120" value="25" />
+                </div>
+                <div class="app__settings-group">
+                    <label for="short-break-duration">Descanso curto (min):</label>
+                    <input type="number" id="short-break-duration" min="1" max="30" value="5" />
+                </div>
+                <div class="app__settings-group">
+                    <label for="long-break-duration">Descanso longo (min):</label>
+                    <input type="number" id="long-break-duration" min="1" max="60" value="15" />
+                </div>
+                <div class="app__settings-group">
+                    <label for="dark-mode-toggle">Modo escuro:</label>
+                    <input type="checkbox" id="dark-mode-toggle" />
+                </div>
+                <div class="app__settings-group">
+                    <label for="sound-select">Som de notificação:</label>
+                    <select id="sound-select">
+                        <option value="default" selected>Default</option>
+                        <option value="none">Nenhum</option>
+                    </select>
+                </div>
+                <button id="settings-close" class="app__settings-close">Fechar</button>
+            </div>
+
             <figure class="app__logo-figure">
                 <img class="app__logo-image" src="/imagens/logo.png" alt="">
             </figure>
@@ -42,39 +75,47 @@
             <div class="app__card">
                 <ul class="app__card-list">
                     <li class="app__card-list-item">
-                        <button data-contexto="foco" class="app__card-button app__card-button--foco active">Foco</button>
+                        <button data-contexto="foco"
+                            class="app__card-button app__card-button--foco active">Foco</button>
                     </li>
                     <li class="app__card-list-item">
-                        <button data-contexto="short" class="app__card-button app__card-button--curto">Descanso curto</button>
+                        <button data-contexto="short" class="app__card-button app__card-button--curto">Descanso
+                            curto</button>
                     </li>
                     <li class="app__card-list-item">
-                        <button data-contexto="long" class="app__card-button app__card-button--longo">Descanso longo</button>
+                        <button data-contexto="long" class="app__card-button app__card-button--longo">Descanso
+                            longo</button>
                     </li>
                 </ul>
                 <div id="timer" class="app__card-timer"></div>
-                <ul class="app__card-list">
-                    <li class="app__card-list-item">
-                        <label class="toggle">
-                            <input class="toggle-checkbox" type="checkbox" id="alternar-musica">
-                            <div class="toggle-switch"></div>
-                        </label>
-                    </li>
-                    <li class="app__card-list-item">
-                        <label class="app__card-list-label" for="alternar-musica">
-                            Música
-                        </label>
-                    </li>
-                </ul>
-                <div class="app__card-primary-button-wrapper">
-                    <button id="start-pause" class="app__card-primary-button">
-                        <img class="app__card-primary-butto-icon" src="/imagens/play_arrow.png" alt="">
-                        <span>Começar</span>
-                    </button>
+                <!-- Stats section -->
+                <div id="stats" class="app__stats">
+                    <p>Total de foco: <span id="total-focus">0</span> min</p>
+                    <p>Sessões concluídas: <span id="completed-sessions">0</span></p>
                 </div>
+                <ul class="app__card-list">
+                    <ul class="app__card-list">
+                        <li class="app__card-list-item">
+                            <label class="toggle">
+                                <input class="toggle-checkbox" type="checkbox" id="alternar-musica">
+                                <div class="toggle-switch"></div>
+                            </label>
+                        </li>
+                        <li class="app__card-list-item">
+                            <label class="app__card-list-label" for="alternar-musica">
+                                Música
+                            </label>
+                        </li>
+                    </ul>
+                    <div class="app__card-primary-button-wrapper">
+                        <button id="start-pause" class="app__card-primary-button">
+                            <img class="app__card-primary-butto-icon" src="/imagens/play_arrow.png" alt="">
+                            <span>Começar</span>
+                        </button>
+                    </div>
             </div>
         </section>
-<<<<<<< HEAD
-        <section class="app__section-task-container">
+        <<<<<<< HEAD <section class="app__section-task-container">
             <div class="app__section-task-content">
                 <header class="app__section-active-task">
                     <p class="app__section-active-task-label">#Em andamento:</p>
@@ -108,7 +149,8 @@
                         <label class="app__form-label">
                             Adicionando tarefa
                         </label>
-                        <textarea required rows="4" class="app__form-textarea" placeholder="No que você está trabalhando?"></textarea>
+                        <textarea required rows="4" class="app__form-textarea"
+                            placeholder="No que você está trabalhando?"></textarea>
                     </div>
                     <footer class="app__form-footer">
                         <button type="button" class="app__form-footer__button app__form-footer__button--delete">
@@ -127,21 +169,22 @@
                     <img src="/imagens/add_circle.png" alt=""> Adicionar nova tarefa
                 </button>
             </div>
-        </section>
+            </section>
 
-        <footer class="app__footer">
-            <p class="app__footer-text">
-                Projeto fictício e sem fins comerciais. Imagens geradas por IA no Adobe Firefly.Desenvolvido por Alura. 
-            </p>
-=======
+            <footer class="app__footer">
+                <p class="app__footer-text">
+                    Projeto fictício e sem fins comerciais. Imagens geradas por IA no Adobe Firefly.Desenvolvido por
+                    Alura.
+                </p>
+                =======
 
-        <footer class="app__footer">
-           <p class="app__footer-text">
-  Projeto educacional desenvolvido para fins de estudo em JavaScript.
-</p>
+                <footer class="app__footer">
+                    <p class="app__footer-text">
+                        Projeto educacional desenvolvido para fins de estudo em JavaScript.
+                    </p>
 
->>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
-        </footer>
+                    >>>>>>> bb438754c0d88e09d360c257b28310264d1c9094
+                </footer>
     </main>
 
 </body>
